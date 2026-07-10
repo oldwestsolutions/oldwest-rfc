@@ -34,7 +34,7 @@ jobs:
         if: hashFiles('package.json') != ''
         run: npm run format:check --if-present
       - name: Validate markdown
-        uses: DavidAnson/markdownlint-cli2-action@v18
+        uses: DavidAnson/markdownlint-cli2-action@v24
         with:
           globs: '**/*.md'
 
